@@ -1,4 +1,4 @@
-# Olivia Li
+![Olivia Li. Mathematics and computation. A critical sine wave rotated 45 degrees.](assets/cover.png)
 
 I’m exploring mathematics and deep learning.
 
@@ -18,5 +18,6 @@ An English and Chinese personal site with light and dark themes and scroll-aware
 
 ## Notes
 
+- [When does a rotated sine wave stop falling?](notes/rotating-a-sine-wave.md)
 - [LingBot-VLA 2.0 learning guide](https://github.com/Lillyli-netizen/lingbot-vla-v2-guide) — a Chinese-language guide with a [CPU action-alignment experiment](https://lillyli-netizen.github.io/Me-designed-page/training-labs/#alignment).
 - [Python learning notes](https://github.com/Lillyli-netizen/python-notes)
