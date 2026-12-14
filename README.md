@@ -1,4 +1,4 @@
-![Olivia Li. Mathematics and computation. A critical sine wave rotated 45 degrees.](assets/cover.png)
+![yueyili. Mathematics and computation. A critical sine wave rotated 45 degrees.](assets/cover.png)
 
 I’m exploring mathematics and deep learning.
 
